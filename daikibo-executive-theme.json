@@ -1,0 +1,151 @@
+{
+  "name": "Daikibo Executive Brief",
+  "dataColors": [
+    "#C9CDD3",
+    "#D7263D",
+    "#8A9099",
+    "#14171C",
+    "#E3E5E8",
+    "#A01C2E",
+    "#B4B9C0",
+    "#5B6068"
+  ],
+  "background": "#F7F6F2",
+  "foreground": "#14171C",
+  "tableAccent": "#D7263D",
+  "foregroundNeutralSecondary": "#6B7079",
+  "foregroundNeutralTertiary": "#A3A7AE",
+  "backgroundLight": "#F7F6F2",
+  "backgroundNeutral": "#DAD8D0",
+  "good": "#5B6068",
+  "neutral": "#C9CDD3",
+  "bad": "#D7263D",
+  "textClasses": {
+    "callout": {
+      "fontSize": 30,
+      "fontFace": "Segoe UI Light",
+      "color": "#14171C"
+    },
+    "title": {
+      "fontSize": 13,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#14171C"
+    },
+    "header": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#14171C"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#6B7079"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#14171C"
+              }
+            },
+            "fontSize": 13
+          }
+        ],
+        "categoryAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#6B7079"
+              }
+            },
+            "titleColor": {
+              "solid": {
+                "color": "#6B7079"
+              }
+            }
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#6B7079"
+              }
+            },
+            "titleColor": {
+              "solid": {
+                "color": "#6B7079"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#DAD8D0"
+              }
+            }
+          }
+        ],
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#14171C"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#6B7079"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F7F6F2"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#ECEAE3"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

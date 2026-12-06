@@ -1,0 +1,178 @@
+{
+  "name": "Daikibo Control Room",
+  "dataColors": [
+    "#F5A524",
+    "#4FB6C8",
+    "#E5685B",
+    "#8E9BAE",
+    "#F7C873",
+    "#2E8FA3",
+    "#B7C2CF",
+    "#C98A1A"
+  ],
+  "background": "#18212D",
+  "foreground": "#E9EEF4",
+  "tableAccent": "#F5A524",
+  "foregroundNeutralSecondary": "#93A1B2",
+  "foregroundNeutralTertiary": "#5B6878",
+  "backgroundLight": "#18212D",
+  "backgroundNeutral": "#263241",
+  "good": "#4FB6C8",
+  "neutral": "#F5A524",
+  "bad": "#E5685B",
+  "textClasses": {
+    "callout": {
+      "fontSize": 26,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#E9EEF4"
+    },
+    "title": {
+      "fontSize": 13,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#E9EEF4"
+    },
+    "header": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#E9EEF4"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#93A1B2"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#18212D"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#263241"
+              }
+            },
+            "radius": 10
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#E9EEF4"
+              }
+            },
+            "fontSize": 13
+          }
+        ],
+        "visualHeader": [
+          {
+            "background": {
+              "solid": {
+                "color": "#18212D"
+              }
+            },
+            "foreground": {
+              "solid": {
+                "color": "#93A1B2"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "categoryAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#93A1B2"
+              }
+            },
+            "titleColor": {
+              "solid": {
+                "color": "#93A1B2"
+              }
+            }
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#93A1B2"
+              }
+            },
+            "titleColor": {
+              "solid": {
+                "color": "#93A1B2"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#263241"
+              }
+            }
+          }
+        ],
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#E9EEF4"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#93A1B2"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#0F1620"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#0B1118"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}
